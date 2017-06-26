@@ -1,4 +1,4 @@
-# Вимоги
+# Загальні вимоги
 
 
 1. Server-side rendering (SEO) Ізоморфна React аплікація
