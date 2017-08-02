@@ -34,7 +34,7 @@
     "category": "film",
     "tags": ["facebook", "кіно"],
     "updated": "2017-07-31T13:44:00Z",
-    "added": "2017-07-31T13:44:00Z",
+    "added": "2017-07-28T10:00:00Z",
     "source": "facebook",
     "price": {
         "from": "100.00",
