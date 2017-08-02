@@ -41,3 +41,39 @@
         "to": "150.00"
     }
     }
+
+## Categories
+
+    [{
+    "_id": "59807e92f36d280abc42e5e8",
+    "id": "film",
+    "name": "Кіно"
+}, {
+    "_id": "598084b6f36d280abc42e86d",
+    "id": "exhibition",
+    "name": "Виставка"
+}, {
+    "_id": "598085baf36d280abc42e8de",
+    "id": "concert",
+    "name": "Концерт"
+}, {
+    "_id": "598085cbf36d280abc42e8e7",
+    "id": "sport",
+    "name": "Спорт"
+}, {
+    "_id": "598085dcf36d280abc42e8eb",
+    "id": "disco",
+    "name": "Клуб/Диско"
+}, {
+    "_id": "598085eef36d280abc42e8ef",
+    "id": "mass_event",
+    "name": "Масовий Захід"
+}, {
+    "_id": "59808601f36d280abc42e8f1",
+    "id": "teatr",
+    "name": "Театр"
+}, {
+    "_id": "59808610f36d280abc42e8f2",
+    "id": "attention",
+    "name": "Увага!"
+}]
