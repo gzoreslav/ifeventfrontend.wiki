@@ -1,15 +1,10 @@
 # Search events
 
-La la
+How to serach
 
-| Назва                                   | Статус | Дата |  Примітка   |
-|-----------------------------------------|--------|------|-------------|
-| Доменне ім'я і хостінг                  |    +   |      |             |
-
-|-----------------------------------------|--------|
-| URL: | http://api.ifcityevent.com/events/search |
-| Method: | Post |
-| Headers: | Content-Type: application/json |
+| URL:     | http://api.ifcityevent.com/events/search |
+| Method:  | Post                                     |
+| Headers: | Content-Type: application/json           |
 
 Body 
     
