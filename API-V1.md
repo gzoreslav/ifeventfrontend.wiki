@@ -3,6 +3,7 @@
 How to serach
 
 | URL:     | http://api.ifcityevent.com/events/search |
+|----------|------------------------------------------|
 | Method:  | Post                                     |
 | Headers: | Content-Type: application/json           |
 
