@@ -20,3 +20,18 @@ Note: All params, marked * are optional. If parameter empty, system returns defa
 | Parameter | Empty result |
 |-|-|
 | categories | events with all categories |
+
+# Entities
+
+## Categories
+
+| Categories | Label |
+| not_set | Масовий захід |
+| film | Кіно |
+| exibition | Виставка |
+| concert | Концерт |
+| disco | Диско |
+| sport | Спорт |
+| teatr | Театр |
+| attention | Увага |
+
