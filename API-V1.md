@@ -36,7 +36,8 @@ Note: All params, marked * are optional. If parameter empty, system returns defa
 
 ## Categories
 
-| Categories | Label |
+| Category | Label |
+|-|-|
 | not_set | Масовий захід |
 | film | Кіно |
 | exibition | Виставка |
