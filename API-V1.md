@@ -23,7 +23,7 @@ Note: All params, marked * are optional. If parameter empty, system returns defa
 
 | Parameter | Empty result |
 |-|-|
-| categories | events with all categories |
+| categories | event category does not matter |
 
 # Entities
 
