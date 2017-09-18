@@ -9,6 +9,13 @@ How to serach
 | Headers: | Content-Type: application/json           |
 | Body: | See below |
 
+    {
+        periods*: ["today"], //TODO
+        categories*: ["sport", "teatr"],
+        show_invalid*: false, //TODO
+        sort*: ["date", "name"] //TODO
+    }
+
 ## Body examples
 
 ### Search sport and teatr events
