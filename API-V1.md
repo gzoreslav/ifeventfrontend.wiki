@@ -6,7 +6,7 @@
 
 Body 
     
-    {
+    `{
         categories: ["sport", "teatr"] - *option (if no returns all categories)
         // TODO
-    }
+    }`
