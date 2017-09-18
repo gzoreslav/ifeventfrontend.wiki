@@ -7,13 +7,17 @@ How to serach
 | URL:     | http://api.ifcityevent.com/events/search |
 | Method:  | Post                                     |
 | Headers: | Content-Type: application/json           |
+| Body: | See below |
 
-Body 
+## Body examples
+
+### Search sport and teatr events
     
     {
         categories*: ["sport", "teatr"]
-        // TODO
     }
+
+*TODO*
 
 Note: All params, marked * are optional. If parameter empty, system returns default data
 
